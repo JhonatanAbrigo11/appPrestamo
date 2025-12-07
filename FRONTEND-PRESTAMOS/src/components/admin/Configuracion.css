@@ -1,0 +1,197 @@
+.configuracion {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.configuracion h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.config-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.config-section {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.config-section h2 {
+  color: #667eea;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.section-description {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.tipos-cuotas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.tipo-cuota-item {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.tipo-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tipo-info strong {
+  min-width: 120px;
+  color: #333;
+}
+
+.dias-input {
+  width: 80px;
+  padding: 8px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.tipo-info span {
+  color: #666;
+  font-size: 14px;
+}
+
+.agregar-tipo {
+  border-top: 2px solid #e0e0e0;
+  padding-top: 20px;
+}
+
+.agregar-tipo h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.form-agregar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form-agregar input {
+  flex: 1;
+  min-width: 150px;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.btn-agregar {
+  padding: 10px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-agregar:hover {
+  background: #45a049;
+}
+
+.omitir-dias-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.omitir-dia-item {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.dia-header {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.dia-header strong {
+  color: #333;
+  font-size: 18px;
+}
+
+.dia-descripcion {
+  color: #666;
+  font-size: 14px;
+}
+
+.dia-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dia-actions button {
+  flex: 1;
+  min-width: 120px;
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.dia-actions button:hover {
+  border-color: #667eea;
+}
+
+.dia-actions button.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+@media (max-width: 1024px) {
+  .config-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .configuracion {
+    padding: 20px;
+  }
+
+  .form-agregar {
+    flex-direction: column;
+  }
+
+  .dia-actions {
+    flex-direction: column;
+  }
+
+  .dia-actions button {
+    width: 100%;
+  }
+}
+

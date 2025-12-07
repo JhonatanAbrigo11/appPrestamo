@@ -1,0 +1,145 @@
+.reportes {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.reportes h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.reporte-filters {
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.reporte-filters .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.reporte-filters label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.reporte-filters input {
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.btn-generar {
+  padding: 12px 24px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-generar:hover {
+  background: #5568d3;
+}
+
+.reporte-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reporte-resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  color: white;
+}
+
+.resumen-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.resumen-item .label {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.resumen-item .value {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.reporte-tabla {
+  overflow-x: auto;
+}
+
+.reporte-tabla table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.reporte-tabla thead {
+  background: #667eea;
+  color: white;
+}
+
+.reporte-tabla th,
+.reporte-tabla td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+}
+
+.reporte-tabla tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.reporte-tabla tbody tr:hover {
+  background: #f0f0f0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .reportes {
+    padding: 20px;
+  }
+
+  .reporte-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .reporte-resumen {
+    grid-template-columns: 1fr;
+  }
+
+  .reporte-tabla {
+    font-size: 12px;
+  }
+}
+

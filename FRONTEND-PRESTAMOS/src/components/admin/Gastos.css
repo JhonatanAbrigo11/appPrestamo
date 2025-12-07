@@ -1,0 +1,250 @@
+.gastos {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.gastos h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.gastos-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+}
+
+.gastos-form-section,
+.gastos-list-section {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.gastos-form-section h2,
+.gastos-list-section h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.gasto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-guardar,
+.btn-limpiar {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-guardar {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-guardar:hover {
+  background: #45a049;
+}
+
+.btn-limpiar {
+  background: #ff9800;
+  color: white;
+}
+
+.btn-limpiar:hover {
+  background: #f57c00;
+}
+
+.gastos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.filtros {
+  display: flex;
+  gap: 10px;
+}
+
+.filtros button {
+  padding: 8px 16px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filtros button.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.resumen-gastos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.resumen-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: center;
+}
+
+.resumen-item span {
+  font-size: 12px;
+  color: #666;
+}
+
+.resumen-item strong {
+  font-size: 18px;
+}
+
+.resumen-item .ingreso {
+  color: #4caf50;
+}
+
+.resumen-item .egreso {
+  color: #ff6b6b;
+}
+
+.gastos-list {
+  overflow-x: auto;
+}
+
+.gastos-list table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.gastos-list thead {
+  background: #667eea;
+  color: white;
+}
+
+.gastos-list th,
+.gastos-list td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+}
+
+.gastos-list tbody tr.ingreso-row {
+  background: #e8f5e9;
+}
+
+.gastos-list tbody tr.egreso-row {
+  background: #ffebee;
+}
+
+.tipo-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tipo-badge.ingreso {
+  background: #4caf50;
+  color: white;
+}
+
+.tipo-badge.egreso {
+  background: #ff6b6b;
+  color: white;
+}
+
+.btn-eliminar {
+  padding: 6px 12px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+}
+
+@media (max-width: 1024px) {
+  .gastos-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .gastos {
+    padding: 20px;
+  }
+
+  .gastos-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filtros {
+    flex-wrap: wrap;
+  }
+
+  .resumen-gastos {
+    grid-template-columns: 1fr;
+  }
+
+  .gastos-list {
+    font-size: 12px;
+  }
+}
+

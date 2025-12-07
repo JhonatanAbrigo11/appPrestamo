@@ -1,0 +1,215 @@
+.cobros {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.cobros h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.cobros-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+}
+
+.buscar-section,
+.prestamo-info,
+.form-cobro {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.buscar-section h2,
+.form-cobro h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.buscar-input {
+  display: flex;
+  gap: 10px;
+}
+
+.buscar-input input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.buscar-input button {
+  padding: 12px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.prestamo-info h3 {
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-cobrar,
+.btn-pdf,
+.btn-limpiar {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-cobrar {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-cobrar:hover {
+  background: #45a049;
+}
+
+.btn-pdf {
+  background: #2196f3;
+  color: white;
+}
+
+.btn-pdf:hover {
+  background: #1976d2;
+}
+
+.btn-limpiar {
+  background: #ff9800;
+  color: white;
+}
+
+.btn-limpiar:hover {
+  background: #f57c00;
+}
+
+.cobros-right h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.tabla-cobros {
+  overflow-x: auto;
+}
+
+.tabla-cobros table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabla-cobros thead {
+  background: #667eea;
+  color: white;
+}
+
+.tabla-cobros th,
+.tabla-cobros td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #e0e0e0;
+}
+
+.tabla-cobros tbody tr.pagada {
+  background: #e8f5e9;
+}
+
+.tabla-cobros tbody tr.pendiente {
+  background: #fff3e0;
+}
+
+.btn-eliminar {
+  padding: 6px 12px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+}
+
+@media (max-width: 1024px) {
+  .cobros-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .cobros {
+    padding: 20px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .tabla-cobros {
+    font-size: 12px;
+  }
+
+  .tabla-cobros th,
+  .tabla-cobros td {
+    padding: 8px;
+  }
+}
+
